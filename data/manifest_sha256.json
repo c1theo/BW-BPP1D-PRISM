@@ -1,0 +1,164 @@
+{
+  "5_Hard28.rar": {
+    "bytes": 10425,
+    "sha256": "cee6c3417a5fd34d69da1142898e70720f32a4b37c2e555e9cc07aae83104fec",
+    "url": "https://raw.githubusercontent.com/mdelorme2/BPPLIB/main/Instances/Benchmarks/5_Hard28.rar"
+  },
+  "Solutions.xlsx": {
+    "bytes": 235079,
+    "sha256": "e783cd15bb3380766ebe20879eea775acf62ea8f75c25285cd4335fa20a6cbb4",
+    "url": "https://raw.githubusercontent.com/mdelorme2/BPPLIB/main/Instances/Solutions/Solutions.xlsx"
+  },
+  "hard28/Hard28_BPP119.txt": {
+    "bytes": 989,
+    "sha256": "01419a57b783eebf8a9dc209f41931ede86ae562830258749bf455b90b9e5651"
+  },
+  "hard28/Hard28_BPP13.txt": {
+    "bytes": 882,
+    "sha256": "73bf7363fb0c9f0ba09ff0d758c36a4c97ee02c49a3c2da64d45a6ed7b4d508d"
+  },
+  "hard28/Hard28_BPP14.txt": {
+    "bytes": 790,
+    "sha256": "c5a4202397e079426f68a83ec5af5e284b6e83f0d632707f6f0ed6d50101febe"
+  },
+  "hard28/Hard28_BPP144.txt": {
+    "bytes": 990,
+    "sha256": "75a376f2c4b84d8fc2af7d9b661848ddc490e2c2a94800904ea514fd73416bdc"
+  },
+  "hard28/Hard28_BPP175.txt": {
+    "bytes": 989,
+    "sha256": "db5bb663a701e9b1a0bed4ce654c91c670c9bf7b90f2da16b313dc920dd81dcc"
+  },
+  "hard28/Hard28_BPP178.txt": {
+    "bytes": 986,
+    "sha256": "682f5677a713c6e695f7f25cee71e4012c223fdfa736dc49a6e1bced20c897fd"
+  },
+  "hard28/Hard28_BPP181.txt": {
+    "bytes": 888,
+    "sha256": "9ba693ed34afbac7360636c24bd8b0e287c93e0ed8bb33ce45b1f4564f4b541c"
+  },
+  "hard28/Hard28_BPP195.txt": {
+    "bytes": 879,
+    "sha256": "e9ea03fd69f87666808d7efe2e30ff81ea365f5056a2418694c8ea6f4126837c"
+  },
+  "hard28/Hard28_BPP359.txt": {
+    "bytes": 890,
+    "sha256": "5945b5d81b2330e07debbfcfd9e2f1a8f13976126775be96f83dbc5486a1298a"
+  },
+  "hard28/Hard28_BPP360.txt": {
+    "bytes": 788,
+    "sha256": "2c5e358472055c58a4a9f447cd9a1ea6ff2a2ae2ebb88f470ed1e35f1df6b73a"
+  },
+  "hard28/Hard28_BPP40.txt": {
+    "bytes": 781,
+    "sha256": "d8e42b3874ff6cf6be1188ae200845c0c5559b493cfa1bfa7fe6755784425325"
+  },
+  "hard28/Hard28_BPP419.txt": {
+    "bytes": 986,
+    "sha256": "95ada7fa6887b1e77f6aff3d0fd3111566d2bbc65d278904a701d06007669825"
+  },
+  "hard28/Hard28_BPP47.txt": {
+    "bytes": 886,
+    "sha256": "3c135e0fed3bd626ff95482d9089fb8f37a897be91e5fcd6116b42ac02dc0eb0"
+  },
+  "hard28/Hard28_BPP485.txt": {
+    "bytes": 882,
+    "sha256": "79936d5ccf5bbde7b602cc55667f4917f9848e2d33d2a22628f6e5af0013e42f"
+  },
+  "hard28/Hard28_BPP531.txt": {
+    "bytes": 983,
+    "sha256": "5b4b31bcc81a57760d48d48acfab862cdf6e5ab725c6556e078bb83041a15028"
+  },
+  "hard28/Hard28_BPP561.txt": {
+    "bytes": 989,
+    "sha256": "971219a85400de1abda0da6c751111f20b333f09b5603ff8b79e3d352a5c4dd7"
+  },
+  "hard28/Hard28_BPP60.txt": {
+    "bytes": 801,
+    "sha256": "69a70ac3ba4eb91106e118d37ab24e1f681632fe3713b9cc2b7a463788e4505a"
+  },
+  "hard28/Hard28_BPP640.txt": {
+    "bytes": 889,
+    "sha256": "eecd349b07fb763cfb3463fb15ff9c4313c0176ebd5ceb86affce7d8584b875b"
+  },
+  "hard28/Hard28_BPP645.txt": {
+    "bytes": 781,
+    "sha256": "c3a3ac52c06ebb10e02201e1a0310722e377a34d91d010428f583868c46be523"
+  },
+  "hard28/Hard28_BPP709.txt": {
+    "bytes": 891,
+    "sha256": "09c3e3026aa95a517968a0eb7632001b5a4c671bad8747ac40b762ca22ead99a"
+  },
+  "hard28/Hard28_BPP716.txt": {
+    "bytes": 887,
+    "sha256": "adaefa8556432a28ff31ff441d1ccd975fc10be9d57bfff1415d8024257e0ed8"
+  },
+  "hard28/Hard28_BPP742.txt": {
+    "bytes": 791,
+    "sha256": "df974faf7338903113dde9035a36442dca2ca32361cbf528a82f256851ef2b34"
+  },
+  "hard28/Hard28_BPP766.txt": {
+    "bytes": 790,
+    "sha256": "09556d856ee1bb70f45bef7c67b35d63b68ed38c38a1f6fec043a4acd9bd07e1"
+  },
+  "hard28/Hard28_BPP781.txt": {
+    "bytes": 972,
+    "sha256": "26aae5c454eef453275c9c385389eef5721072cc0374c5c9b757d98a4365b423"
+  },
+  "hard28/Hard28_BPP785.txt": {
+    "bytes": 888,
+    "sha256": "01916ddead0fd50bd4d82e59a467e0a18a42523b73aa7aed709cf5cc8d0e80f4"
+  },
+  "hard28/Hard28_BPP814.txt": {
+    "bytes": 985,
+    "sha256": "d3603199137226c117487d635950626b37c26370e7f5ffe9d2e37dc2e8710963"
+  },
+  "hard28/Hard28_BPP832.txt": {
+    "bytes": 795,
+    "sha256": "11a89226b4ad47f73aa4131cfc5388cb504f1145b7adbcb7d85f26392026a833"
+  },
+  "hard28/Hard28_BPP900.txt": {
+    "bytes": 989,
+    "sha256": "8d6d849b0c8d8781c539244433036beb753f1df697212d3b988a5535326dc968"
+  },
+  "orlib/binpack1.txt": {
+    "bytes": 7664,
+    "sha256": "891fe4b3be86371b120ccaf37ce4525b5b0a2fc249d38725cd3216fbaa42b172",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/binpack1.txt"
+  },
+  "orlib/binpack2.txt": {
+    "bytes": 15536,
+    "sha256": "86fd8c3d3007047b2ed2e6d2d09924c04d286070968804643d20fd56f9123331",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/binpack2.txt"
+  },
+  "orlib/binpack3.txt": {
+    "bytes": 30606,
+    "sha256": "24ef075e7f6f26f55dddba907d2d4fc117b04ac543e0a35d595b3635435e1e02",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/binpack3.txt"
+  },
+  "orlib/binpack4.txt": {
+    "bytes": 60730,
+    "sha256": "a87d04d0157b829a21538ca2e52331c55f367440a9f9e131f2a97290e415ebc6",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/binpack4.txt"
+  },
+  "orlib/binpack5.txt": {
+    "bytes": 6443,
+    "sha256": "33cb019a3f05d972abeffdc37ebc6ee31bf84c69b5b2a7a0443b41277a74f546",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/binpack5.txt"
+  },
+  "orlib/binpack6.txt": {
+    "bytes": 12484,
+    "sha256": "b832c391bdd36221cc3e0285af474717ebd83481e7ee50a9bd88339fb8bbfd6b",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/binpack6.txt"
+  },
+  "orlib/binpack7.txt": {
+    "bytes": 25383,
+    "sha256": "30eb806cab226c398f9a524cad04d19dc64494e5e8778cb22357cd463e112ab8",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/binpack7.txt"
+  },
+  "orlib/binpack8.txt": {
+    "bytes": 50603,
+    "sha256": "841eb57d0417a70e9b60c617c590671ace73f39445a0424257a121c4876eadf6",
+    "url": "https://people.brunel.ac.uk/~mastjjb/jeb/orlib/files/binpack8.txt"
+  }
+}

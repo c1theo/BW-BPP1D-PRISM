@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use BW-BPP1D-PRISM or its verified 188-instance 1D-BPP benchmark suite, please cite this work."
+title: "BW-BPP1D-PRISM: Pure C++20 Exact L2/DFF Bounds, Gilmore-Gomory Column-Generation Diving and Bitset HI_BP / GGA-CGT Across 188 Official OR-Library and Hard28 Benchmarks"
+authors:
+  - family-names: "Coleman"
+    given-names: "Theo"
+    affiliation: "BespokeWorks AI Ltd, Birmingham, United Kingdom"
+date-released: "2026-12-26"
+license: "MIT"
+url: "https://github.com/c1theo/BW-BPP1D-PRISM"
